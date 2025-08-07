@@ -1,0 +1,1 @@
+// Navigation bar with login/logout, links
